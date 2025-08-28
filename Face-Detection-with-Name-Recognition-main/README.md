@@ -10,14 +10,3 @@ Python face detection with name of the person and training of the dataset to rec
   - add your name in the list (names = [none,"Shreyas"]) depending on the number of faces trained in the model.<br>
   - run the file, following output will be displayed on the screen.<br>
 </ol>
-
-# YouTube Video
-Link : <a href="https://www.youtube.com/watch?v=Id-jWnmqPoE">https://www.youtube.com/watch?v=Id-jWnmqPoE</a>
-
-
-
-# Output Screen
-
-![Animated GIF-downsized_large](https://user-images.githubusercontent.com/42066122/115507607-f770e880-a299-11eb-9a98-2e481024c16e.gif)
-
-
